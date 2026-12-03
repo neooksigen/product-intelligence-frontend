@@ -49,7 +49,7 @@ async function createSqlPlan(question: string): Promise<SqlPlan | null> {
         Authorization: `Bearer ${process.env.OPENAI_API_KEY}`,
       },
       body: JSON.stringify({
-        model: "gpt-5-mini",
+        model: "gpt-6.1-terra", 
         instructions: `You translate a user question into one PostgreSQL read-only query for the table detail_price. Return JSON only: {"title":"short title","sql":"one query"}.
 
 Allowed table and columns only:
